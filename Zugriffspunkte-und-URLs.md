@@ -1,3 +1,3 @@
 **Stuttgart:**
-- MQTT: mqtt.stg.freifunk-iot.de
-- HTTP(S) inbound: http.stg.freifunk-iot.de
+- MQTT: demo.freifunk-iot.de
+- HTTP(S) inbound: demo.freifunk-iot.de
